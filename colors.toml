@@ -36,13 +36,10 @@ light_foreground     = "#C3CED6"
 bright_foreground    = "#F4F7F8"
 muted                = "#9FB0BC"
 
-# Semantic colors without a color0..color15 slot.
+# Semantic colors the templates consume (the resolver derives the canonical
+# color0..color15 ANSI slots from these).
 orange               = "#D08770"
 brown                = "#A3866A"
-
-# Semantic names the templates consume, spelled out so `omarchy agent look
-# theme` and the theme contract read the same palette the resolver derives
-# from color0..color15 below. Same values, no visual change.
 red                  = "#E06C60"
 yellow               = "#EBCB8B"
 green                = "#A3BE8C"
@@ -63,22 +60,7 @@ bright_magenta       = "#C29AB2"
 hyprland_active_border   = "#A47591"
 hyprland_inactive_border = "#46586A"
 
-# ── ANSI 16-color palette (canonical) ──────────────────────────────────────
-# Hue-preserved recalibrations on the dark slate canvas, every color >= 3.4:1;
-# the teal is the CDE Default slot, the mauve is NorthernSky's selection.
-color0  = "#2A3842"   # black   (surface — background)
-color1  = "#E06C60"   # red
-color2  = "#A3BE8C"   # green
-color3  = "#EBCB8B"   # yellow
-color4  = "#81A1C1"   # blue
-color5  = "#A47591"   # magenta (NorthernSky mauve)
-color6  = "#4992A7"   # cyan    (the CDE teal)
-color7  = "#E8EDEF"   # white   (foreground)
-color8  = "#9FB0BC"   # br black  (muted)
-color9  = "#E88378"   # br red
-color10 = "#B4C99E"   # br green
-color11 = "#F0D6A0"   # br yellow
-color12 = "#97B3CD"   # br blue
-color13 = "#C29AB2"   # br magenta
-color14 = "#6FAABD"   # br cyan
-color15 = "#F4F7F8"   # br white  (bright foreground)
+# The semantic ANSI keys above are the source of truth; the resolver derives
+# the canonical color0..color15 slots from them. Hue-preserved recalibrations
+# on the dark slate canvas, every color >= 3.4:1; the teal is the CDE Default
+# slot, the mauve is NorthernSky's selection.
