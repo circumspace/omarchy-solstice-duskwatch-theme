@@ -10,8 +10,8 @@ Every core color is slot-exact from `Default.dp` (canvas excepted — CDE's
 default backdrop was light-slate) plus `NorthernSky.dp`'s mauve slot, so the
 mauve reads at 3.6:1 and the teal at 3.4:1 on the canvas. See
 [Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme)
-for the light variant.
-
+for the lpight variant.
+:q\
 ## Preview
 
 ![Solstice Duskwatch](screenshots/duskwatch.png)
