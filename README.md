@@ -14,7 +14,7 @@ for the lpight variant.
 :q\
 ## Preview
 
-![Solstice Duskwatch](screenshots/duskwatch.png)
+![Solstice Duskwatch](preview.png)
 
 Captured with [omarchy-theme-photograph](https://github.com/andreas-bylund/omarchy-theme-photograph)
 (its `hero` scene: editor, system monitor, terminal, and Files on `backgrounds/`
@@ -50,16 +50,13 @@ git clone https://github.com/circumspace/omarchy-solstice-duskwatch-theme \
 | Canvas (terminal, docs) | `#22303A` | inverted CDE default backdrop |
 | Ink (foreground) | `#E8EDEF` | ink on dark slate |
 
-Full provenance in [`palette.txt`](palette.txt).
-
 ## What's themed
 
 - **Hyprland** — mauve active border (`#A47591`) over a dark slate inactive
   border (`#46586A`) — warm vs subdued cool, so focus is always obvious.
 - **GTK 3 / GTK 4** — teal-slate chrome over dark slate window bodies, mauve
-  selection; sharp CDE corners (`border-radius: 0`). GTK loads user CSS once
-  at startup, so **restart** GTK apps after switching *into or out of* this
-  theme for colors to take.
+  selection, via the generated templates; colors follow `colors.toml` like the
+  stock themes.
 - **Terminal** — Ghostty / Alacritty / Kitty / foot palettes generated from
   `colors.toml`; terminals sit on the dark slate canvas with every ANSI color
   at 3.8:1 or better.
