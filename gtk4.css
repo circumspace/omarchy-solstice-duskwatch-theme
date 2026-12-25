@@ -1,8 +1,8 @@
 /* CDE Duskwatch — GTK4 selection colors (salmon on dark slate).
    NOTE: !important is NOT supported by the GTK CSS parser. */
-@define-color accent_bg_color #EDA870;
+@define-color accent_bg_color #A47591;
 @define-color accent_fg_color #22303A;
-@define-color accent_color #EDA870;
+@define-color accent_color #A47591;
 
 @define-color window_bg_color #2A3842;
 @define-color window_fg_color #E8EDEF;
@@ -22,13 +22,13 @@
 @define-color theme_fg_color #E8EDEF;
 @define-color theme_base_color #22303A;
 @define-color theme_text_color #E8EDEF;
-@define-color theme_selected_bg_color #EDA870;
+@define-color theme_selected_bg_color #A47591;
 @define-color theme_selected_fg_color #22303A;
 @define-color theme_unfocused_bg_color #3A4A56;
 @define-color theme_unfocused_fg_color #E8EDEF;
 @define-color theme_unfocused_base_color #22303A;
 @define-color theme_unfocused_text_color #E8EDEF;
-@define-color theme_unfocused_selected_bg_color #EDA870;
+@define-color theme_unfocused_selected_bg_color #A47591;
 @define-color theme_unfocused_selected_fg_color #22303A;
 
 
@@ -59,29 +59,29 @@ treeview, treeview.view {
   color: @sidebar_fg_color;
 }
 .gtkstyle-fallback:selected {
-  background-color: #EDA870;
+  background-color: #A47591;
   color: #000000;
 }
 
 .view:selected, .view:selected:focus,
 iconview:selected, iconview:selected:focus,
 textview text:selected, textview text:selected:focus {
-  background-color: #EDA870;
+  background-color: #A47591;
   color: #000000;
 }
 
 row:selected {
-  background-color: #EDA870;
+  background-color: #A47591;
   color: #000000;
 }
 
 entry:selected, entry selection {
-  background-color: #EDA870;
+  background-color: #A47591;
   color: #000000;
 }
 
 treeview.view:selected, treeview.view:selected:focus {
-  background-color: #EDA870;
+  background-color: #A47591;
   color: #000000;
 }
 

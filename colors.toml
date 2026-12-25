@@ -1,28 +1,28 @@
 mode = "dark"
 
 # Solstice Duskwatch — the CDE "Default" palette (Default.dp) with its canvas
-# inverted to dark slate: reef water at dusk. Salmon titlebars, teal chrome,
-# and dark slate windows — the authentic Default family, dark-companioned to
-# Solstice Reef the way Solstice Nightwatch companions Solstice Daylight.
+# inverted to dark slate and NorthernSky's mauve selection: reef water at
+# dusk. Mauve titlebars, teal chrome, and dark slate windows — the authentic
+# Default family, dark-companioned to Solstice Reef the way Solstice
+# Nightwatch companions Solstice Daylight.
 #
-# Salmon   #EDA870  slot 1 — selection, active titlebar, focus, hover (exact)
+# Mauve   #A47591  NorthernSky.dp slot 1 — selection, active titlebar, focus
 # Teal     #4992A7  slot 6 — chrome, menubars, front panel (exact)
 # Slate    #8998AA  slot 3 — workspace buttons, secondary chrome (exact)
 # D.Slate  #686F82  slot 4 — troughs, recessed (exact)
 # Canvas   #22303A  dark slate — the one inverted slot: CDE's default backdrop
-#                   was light-slate; darkened so salmon reads at 6.7:1.
+#                   was light-slate; darkened so the mauve reads at 3.6:1.
 #
-# The semantic `accent` is the salmon itself: on this canvas it stands at
-# 6.7:1, far above the 3:1 floor, so unlike Reef's light canvas no
-# recalibration is needed. Terminals and GTK keep the slot-exact salmon via
-# selection_background/selection_foreground; the semantic `selection` is a
-# 25% salmon wash of the canvas so the generated apps' foreground measures
-# at 6.9:1 and the salmon accent at 4.1:1.
+# The semantic `accent` is the mauve itself: on this canvas it stands at
+# 3.6:1, above the 3:1 floor. Terminals and GTK keep it via
+# selection_background/selection_foreground (black ink on mauve, 5.5:1);
+# the semantic `selection` is a 14% mauve wash of the canvas so the
+# generated apps' foreground measures at 9.7:1 and the mauve accent at 3.0:1.
 
 # ── Structure ────────────────────────────────────────────────────────────────
-accent               = "#EDA870"
-selection            = "#554E48"
-selection_background = "#EDA870"
+accent               = "#A47591"
+selection            = "#343A46"
+selection_background = "#A47591"
 selection_foreground = "#000000"
 
 background           = "#2A3842"
@@ -48,30 +48,30 @@ yellow               = "#EBCB8B"
 green                = "#A3BE8C"
 cyan                 = "#4992A7"
 blue                 = "#81A1C1"
-magenta              = "#EDA870"
+magenta              = "#A47591"
 bright_red           = "#E88378"
 bright_yellow        = "#F0D6A0"
 bright_green         = "#B4C99E"
 bright_cyan          = "#6FAABD"
 bright_blue          = "#97B3CD"
-bright_magenta       = "#F0BC8C"
+bright_magenta       = "#C29AB2"
 
 # ── Hyprland borders ───────────────────────────────────────────────────────
-# Slot-exact CDE window frames: vivid warm salmon marks the active window;
+# CDE window frames: NorthernSky's mauve marks the active window;
 # the inactive frame is a darkened slate — subdued so focus never reads as
 # ambiguous. Teal chrome lives on the bar and GTK.
-hyprland_active_border   = "#EDA870"
+hyprland_active_border   = "#A47591"
 hyprland_inactive_border = "#46586A"
 
 # ── ANSI 16-color palette (canonical) ──────────────────────────────────────
-# Hue-preserved recalibrations on the dark slate canvas, every color >= 3.8:1;
-# the salmon and cyan are the CDE Default slots themselves.
+# Hue-preserved recalibrations on the dark slate canvas, every color >= 3.4:1;
+# the teal is the CDE Default slot, the mauve is NorthernSky's selection.
 color0  = "#2A3842"   # black   (surface — background)
 color1  = "#E06C60"   # red
 color2  = "#A3BE8C"   # green
 color3  = "#EBCB8B"   # yellow
 color4  = "#81A1C1"   # blue
-color5  = "#EDA870"   # magenta (the CDE salmon)
+color5  = "#A47591"   # magenta (NorthernSky mauve)
 color6  = "#4992A7"   # cyan    (the CDE teal)
 color7  = "#E8EDEF"   # white   (foreground)
 color8  = "#9FB0BC"   # br black  (muted)
@@ -79,6 +79,6 @@ color9  = "#E88378"   # br red
 color10 = "#B4C99E"   # br green
 color11 = "#F0D6A0"   # br yellow
 color12 = "#97B3CD"   # br blue
-color13 = "#F0BC8C"   # br magenta
+color13 = "#C29AB2"   # br magenta
 color14 = "#6FAABD"   # br cyan
 color15 = "#F4F7F8"   # br white  (bright foreground)

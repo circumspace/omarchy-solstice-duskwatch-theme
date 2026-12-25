@@ -2,14 +2,14 @@
 
 The **dark** companion to [Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme):
 the authentic CDE "Default" palette (`Default.dp`) with its canvas inverted to
-dark slate — reef water at dusk. Salmon titlebars and selection, teal-slate
-chrome, and dark slate windows, named for the hour the CDE workstation's
-salmon glows against a darkening sky.
+dark slate and NorthernSky's mauve selection — reef water at dusk. Mauve
+titlebars and selection, teal-slate chrome, and dark slate windows, named for
+the hour the CDE workstation's mauve glows against a darkening sky.
 
-Every core color is slot-exact from `Default.dp`; only the canvas is inverted
-(CDE's default backdrop was light-slate), so the salmon reads at 6.7:1 and the
-teal at 3.8:1 on it — the same warm-on-cool relationship the Default palette
-was built on. See [Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme)
+Every core color is slot-exact from `Default.dp` (canvas excepted — CDE's
+default backdrop was light-slate) plus `NorthernSky.dp`'s mauve slot, so the
+mauve reads at 3.6:1 and the teal at 3.4:1 on the canvas. See
+[Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme)
 for the light variant.
 
 ## Preview
@@ -35,7 +35,7 @@ git clone https://github.com/circumspace/omarchy-solstice-duskwatch-theme \
 
 | Role | Hex | Source |
 |------|-----|--------|
-| Salmon (selection, active border) | `#EDA870` | `Default.dp` slot 1, exact |
+| Mauve (selection, active border) | `#A47591` | `NorthernSky.dp` slot 1, exact |
 | Teal (chrome, menubars) | `#4992A7` | `Default.dp` slot 6, exact |
 | Slate (workspace buttons) | `#8998AA` | `Default.dp` slot 3, exact |
 | Dark slate (troughs, recessed) | `#686F82` | `Default.dp` slot 4, exact |
@@ -46,9 +46,9 @@ Full provenance in [`palette.txt`](palette.txt).
 
 ## What's themed
 
-- **Hyprland** — salmon active border (`#EDA870`) over a dark slate inactive
-  border (`#46586A`) — vivid warm vs subdued cool, so focus is always obvious.
-- **GTK 3 / GTK 4** — teal-slate chrome over dark slate window bodies, salmon
+- **Hyprland** — mauve active border (`#A47591`) over a dark slate inactive
+  border (`#46586A`) — warm vs subdued cool, so focus is always obvious.
+- **GTK 3 / GTK 4** — teal-slate chrome over dark slate window bodies, mauve
   selection; sharp CDE corners (`border-radius: 0`). GTK loads user CSS once
   at startup, so **restart** GTK apps after switching *into or out of* this
   theme for colors to take.
