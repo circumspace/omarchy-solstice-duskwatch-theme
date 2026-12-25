@@ -1,0 +1,45 @@
+# Solstice Duskwatch — palette reference
+# Derived from the CDE "Default" palette (Default.dp in cdesktopenv/cde) with
+# the canvas inverted to dark slate: Reef Nocturne's scheme, named for the
+# hour the CDE workstation's salmon titlebars glow against a darkening sky.
+#
+# Slot provenance (Default.dp, 48-bit originals):
+#   salmon  #EDA870  slot 1 — active titlebar, selection, focus, hover
+#   grey    #999999  slot 2 — inactive window borders
+#   teal    #4992A7  slot 6 — menubars, front panel, window chrome
+#   slate   #8998AA  slot 3 — workspace buttons, secondary chrome
+#   dslate  #686F82  slot 4 — troughs, recessed surfaces
+# The canvas is the one inverted slot: CDE's default backdrop was light-slate;
+# here it becomes dark slate so the salmon reads at 6.7:1 and the teal at
+# 3.8:1 — the same warm-on-cool relationship the Default palette was built on.
+canvas            #22303A   # dark slate terminal / document background
+chrome            #3A4A56   # panels, bars, menubars (darkened slot-6 teal)
+surface           #2A3842   # window bodies (ANSI black / background)
+raised            #46586A   # raised surfaces, inactive border
+recessed          #1A242C   # troughs, deepest bevel shadows
+salmon            #EDA870   # selection, active titlebar, focus, hover
+teal              #4992A7   # secondary chrome, links
+slate             #8998AA   # workspace buttons, secondary chrome
+ink               #E8EDEF   # primary foreground
+muted             #9FB0BC   # secondary text
+# ANSI 16 (terminal) — hue-preserved recalibrations on the dark slate canvas,
+# every color >= 3.8:1; the salmon and teal are the CDE slots themselves.
+color00  black    #2A3842
+color01  red      #E06C60
+color02  green    #A3BE8C
+color03  yellow   #EBCB8B
+color04  blue     #81A1C1
+color05  magenta  #EDA870   # the CDE salmon
+color06  cyan     #4992A7   # the CDE teal
+color07  white    #E8EDEF
+color08  br black #9FB0BC
+color09  br red   #E88378
+color10  br green #B4C99E
+color11  br yel   #F0D6A0
+color12  br blue  #97B3CD
+color13  br mag   #F0BC8C
+color14  br cyan  #6FAABD
+color15  br white #F4F7F8
+
+# Light companion: Solstice Reef
+# https://github.com/circumspace/omarchy-solstice-reef-theme

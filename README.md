@@ -1,0 +1,93 @@
+# Solstice — Duskwatch
+
+The **dark** companion to [Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme):
+the authentic CDE "Default" palette (`Default.dp`) with its canvas inverted to
+dark slate — reef water at dusk. Salmon titlebars and selection, teal-slate
+chrome, and dark slate windows, named for the hour the CDE workstation's
+salmon glows against a darkening sky.
+
+Every core color is slot-exact from `Default.dp`; only the canvas is inverted
+(CDE's default backdrop was light-slate), so the salmon reads at 6.7:1 and the
+teal at 3.8:1 on it — the same warm-on-cool relationship the Default palette
+was built on. See [Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme)
+for the light variant.
+
+## Preview
+
+![Solstice Duskwatch](screenshots/duskwatch.png)
+
+## Install
+
+```bash
+omarchy theme install https://github.com/circumspace/omarchy-solstice-duskwatch-theme
+```
+
+Then select **Solstice Duskwatch** from the Omarchy theme picker.
+
+Or manually:
+
+```bash
+git clone https://github.com/circumspace/omarchy-solstice-duskwatch-theme \
+  ~/.config/omarchy/themes/solstice-duskwatch
+```
+
+## Palette
+
+| Role | Hex | Source |
+|------|-----|--------|
+| Salmon (selection, active border) | `#EDA870` | `Default.dp` slot 1, exact |
+| Teal (chrome, menubars) | `#4992A7` | `Default.dp` slot 6, exact |
+| Slate (workspace buttons) | `#8998AA` | `Default.dp` slot 3, exact |
+| Dark slate (troughs, recessed) | `#686F82` | `Default.dp` slot 4, exact |
+| Canvas (terminal, docs) | `#22303A` | inverted CDE default backdrop |
+| Ink (foreground) | `#E8EDEF` | ink on dark slate |
+
+Full provenance in [`palette.txt`](palette.txt).
+
+## What's themed
+
+- **Hyprland** — salmon active border (`#EDA870`) over a dark slate inactive
+  border (`#46586A`) — vivid warm vs subdued cool, so focus is always obvious.
+- **GTK 3 / GTK 4** — teal-slate chrome over dark slate window bodies, salmon
+  selection; sharp CDE corners (`border-radius: 0`). GTK loads user CSS once
+  at startup, so **restart** GTK apps after switching *into or out of* this
+  theme for colors to take.
+- **Terminal** — Ghostty / Alacritty / Kitty / foot palettes generated from
+  `colors.toml`; terminals sit on the dark slate canvas with every ANSI color
+  at 3.8:1 or better.
+- **Browser chrome** — `chromium.theme` sets the frame tint; apply with
+  `omarchy theme set browser` (the policy write needs sudo). For full
+  toolbar/tab colors, enable **Use GTK** in the browser's appearance settings —
+  Chromium picks up this theme's GTK CSS.
+- **Neovim** — generated from `colors.toml` by Omarchy 4's theme pipeline.
+- **btop, Zed/VS Code, Helix** — generated from `colors.toml`.
+
+## Wallpapers
+
+Eleven procedurally-generated backdrops in `backgrounds/` (6K), rendered at
+an 8× tile scale from [NsCDE](https://github.com/NsCDE/NsCDE) XPM patterns
+with the Motif colorset derived from this palette's canvas (`bg #22303A`,
+`ts #91989D`, `bs #646E75`, `sel #434F57`): **Solyaris, Dune, Toronto,
+SandLight, CircuitBoards, Lattice, PinStripe, RicePaper, RakedSand, Wooly,
+Ankh**. Regenerate them with
+[circumspace/scripts `gen-cde-wallpapers`](https://github.com/circumspace/scripts).
+
+## Solstice family
+
+- [Solstice Reef](https://github.com/circumspace/omarchy-solstice-reef-theme)
+  — the light variant this theme inverts
+- [Solstice Daylight](https://github.com/circumspace/omarchy-solstice-daylight-theme)
+  — Solaris 9 CDE capture
+- [Solstice Nightwatch](https://github.com/circumspace/omarchy-solstice-nightwatch-theme)
+  — NsCDE dark companion
+- [Solstice Crimson](https://github.com/circumspace/omarchy-solstice-crimson-theme)
+  — original Solaris CDE Crimson4 palette
+
+## Credits
+
+- CDE "Default" palette: [cdesktopenv/cde](https://github.com/cdesktopenv/cde)
+- [NsCDE](https://github.com/NsCDE/NsCDE) backdrop tiles
+
+## License
+
+MIT — see [LICENSE](LICENSE).

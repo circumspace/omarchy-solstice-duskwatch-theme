@@ -1,0 +1,84 @@
+mode = "dark"
+
+# Solstice Duskwatch — the CDE "Default" palette (Default.dp) with its canvas
+# inverted to dark slate: reef water at dusk. Salmon titlebars, teal chrome,
+# and dark slate windows — the authentic Default family, dark-companioned to
+# Solstice Reef the way Solstice Nightwatch companions Solstice Daylight.
+#
+# Salmon   #EDA870  slot 1 — selection, active titlebar, focus, hover (exact)
+# Teal     #4992A7  slot 6 — chrome, menubars, front panel (exact)
+# Slate    #8998AA  slot 3 — workspace buttons, secondary chrome (exact)
+# D.Slate  #686F82  slot 4 — troughs, recessed (exact)
+# Canvas   #22303A  dark slate — the one inverted slot: CDE's default backdrop
+#                   was light-slate; darkened so salmon reads at 6.7:1.
+#
+# The semantic `accent` is the salmon itself: on this canvas it stands at
+# 6.7:1, far above the 3:1 floor, so unlike Reef's light canvas no
+# recalibration is needed. Terminals and GTK keep the slot-exact salmon via
+# selection_background/selection_foreground; the semantic `selection` is a
+# 25% salmon wash of the canvas so the generated apps' foreground measures
+# at 6.9:1 and the salmon accent at 4.1:1.
+
+# ── Structure ────────────────────────────────────────────────────────────────
+accent               = "#EDA870"
+selection            = "#554E48"
+selection_background = "#EDA870"
+selection_foreground = "#000000"
+
+background           = "#2A3842"
+dark_background      = "#3A4A56"
+darker_background    = "#1A242C"
+lighter_background   = "#46586A"
+
+foreground           = "#E8EDEF"
+dark_foreground      = "#9FB0BC"
+light_foreground     = "#C3CED6"
+bright_foreground    = "#F4F7F8"
+muted                = "#9FB0BC"
+
+# Semantic colors without a color0..color15 slot.
+orange               = "#D08770"
+brown                = "#A3866A"
+
+# Semantic names the templates consume, spelled out so `omarchy agent look
+# theme` and the theme contract read the same palette the resolver derives
+# from color0..color15 below. Same values, no visual change.
+red                  = "#E06C60"
+yellow               = "#EBCB8B"
+green                = "#A3BE8C"
+cyan                 = "#4992A7"
+blue                 = "#81A1C1"
+magenta              = "#EDA870"
+bright_red           = "#E88378"
+bright_yellow        = "#F0D6A0"
+bright_green         = "#B4C99E"
+bright_cyan          = "#6FAABD"
+bright_blue          = "#97B3CD"
+bright_magenta       = "#F0BC8C"
+
+# ── Hyprland borders ───────────────────────────────────────────────────────
+# Slot-exact CDE window frames: vivid warm salmon marks the active window;
+# the inactive frame is a darkened slate — subdued so focus never reads as
+# ambiguous. Teal chrome lives on the bar and GTK.
+hyprland_active_border   = "#EDA870"
+hyprland_inactive_border = "#46586A"
+
+# ── ANSI 16-color palette (canonical) ──────────────────────────────────────
+# Hue-preserved recalibrations on the dark slate canvas, every color >= 3.8:1;
+# the salmon and cyan are the CDE Default slots themselves.
+color0  = "#2A3842"   # black   (surface — background)
+color1  = "#E06C60"   # red
+color2  = "#A3BE8C"   # green
+color3  = "#EBCB8B"   # yellow
+color4  = "#81A1C1"   # blue
+color5  = "#EDA870"   # magenta (the CDE salmon)
+color6  = "#4992A7"   # cyan    (the CDE teal)
+color7  = "#E8EDEF"   # white   (foreground)
+color8  = "#9FB0BC"   # br black  (muted)
+color9  = "#E88378"   # br red
+color10 = "#B4C99E"   # br green
+color11 = "#F0D6A0"   # br yellow
+color12 = "#97B3CD"   # br blue
+color13 = "#F0BC8C"   # br magenta
+color14 = "#6FAABD"   # br cyan
+color15 = "#F4F7F8"   # br white  (bright foreground)
