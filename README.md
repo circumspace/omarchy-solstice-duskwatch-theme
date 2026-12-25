@@ -16,6 +16,14 @@ for the light variant.
 
 ![Solstice Duskwatch](screenshots/duskwatch.png)
 
+Captured with [omarchy-theme-photograph](https://github.com/andreas-bylund/omarchy-theme-photograph)
+(its `hero` scene: editor, system monitor, terminal, and Files on `backgrounds/`
+tiled 2×2, square corners, virtual screen at 1920×1080 @2×):
+
+```bash
+OTP_FILES_DIR=<theme>/backgrounds omarchy-theme-photograph shoot --scenes hero --keep-png --out <dir>
+```
+
 ## Install
 
 ```bash
